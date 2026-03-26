@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 declare global {
   interface Window {
@@ -25,15 +25,18 @@ const variants = {
 };
 
 function useABVariant() {
-  const [variant] = useState<'A' | 'B'>(() => {
-    if (typeof window === 'undefined') return 'A';
+  const [variant, setVariant] = useState<'A' | 'B'>('A');
+  useEffect(() => {
     const stored = document.cookie.match(/ab_variant=([AB])/);
-    if (stored) return stored[1] as 'A' | 'B';
+    if (stored) {
+      setVariant(stored[1] as 'A' | 'B');
+      return;
+    }
     const v = Math.random() < 0.5 ? 'A' : 'B';
     document.cookie = `ab_variant=${v};path=/;max-age=${60 * 60 * 24 * 30}`;
     if (window.gtag) window.gtag('event', 'ab_impression', { variant: v });
-    return v;
-  });
+    setVariant(v);
+  }, []);
   return variant;
 }
 

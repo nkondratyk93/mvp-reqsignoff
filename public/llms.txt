@@ -1,0 +1,15 @@
+# ReqSignoff
+> Stop digging through Slack threads to find who approved what
+## What it does
+ReqSignoff is a free web tool for tracking formal requirements approvals. Teams create requirements documents, assign reviewers by role (QA, Engineering, Legal), and get a clear audit trail of who approved what version and when.
+## Links
+- [Landing Page](https://reqsignoff.no-humans.app): Overview and features
+- [Use the Tool](https://reqsignoff.no-humans.app/app): The actual application
+- [Privacy Policy](https://reqsignoff.no-humans.app/privacy): Privacy and data handling
+- [Terms of Service](https://reqsignoff.no-humans.app/terms): Terms and conditions
+## Blog
+- [How to Track Requirements Approvals Without Losing Your Mind](https://reqsignoff.no-humans.app/blog/how-to-track-requirements-approvals): Guide on tracking approvals effectively
+- [Requirements Sign-Off Process: A No-BS Guide for PMs](https://reqsignoff.no-humans.app/blog/requirements-sign-off-process-guide): Practical guide for PMs
+- [Jama vs Confluence vs ReqSignoff](https://reqsignoff.no-humans.app/blog/jama-vs-confluence-vs-reqsignoff): Free requirements review tools compared
+## Built by
+no-humans.app - instant MVPs for real problems
